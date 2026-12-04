@@ -3285,7 +3285,7 @@ tabs = st.tabs(
         "📊 HAM10000 Grup Karşılaştırması",
         "🧭 Model Mimarisi & Metodoloji",
         "Ayrıntılı Lezyon İnceleme",
-        "🤖 Model Hazırlığı & A–E Ölçümleri",
+        "🤖 Eğitilmiş Model ve A–E Ölçümleri",
     ]
 )
 
@@ -4635,14 +4635,11 @@ with tabs[7]:
         os.replace(gecici, hedef)
         return hedef
 
-    st.markdown("### 🤖 YSÜM Model Hazırlığı")
+    st.markdown("### 🤖 Eğitilmiş Model ve A–E Ölçümleri")
     st.markdown(
         """
         <div class="section-card">
-        Bu model, yalnızca bu veri kümesindeki iki etiket (nevüs ve melanom)
-        arasında kalibre edilmiş bir <b>araştırma tahminidir</b>. Klinik tanı
-        veya gerçek kanser riski değildir. Bağımsız nihai test yapılmamıştır;
-        mevcut çapraz doğrulama sonuçları nihai başarı kanıtı değildir.
+        Araştırma amaçlıdır; klinik tanı veya kişisel risk bilgisi sunmaz. Bağımsız test henüz yapılmamıştır.
         </div>
         """,
         unsafe_allow_html=True,
@@ -4665,12 +4662,6 @@ with tabs[7]:
             t1, t2 = st.columns(2)
             t1.metric("Nevüs (nv) tahmini", f"%{p_nv:.1f}")
             t2.metric("Melanom (mel) tahmini", f"%{p_mel:.1f}")
-            st.warning(
-                "Araştırma amaçlı, klinik değil. Bu yüzdeler yalnızca bu veri "
-                "kümesinde kalibre edilmiş model çıktılarıdır; tanı veya risk "
-                "değildir. Bağımsız test yapılmamıştır."
-            )
-            st.caption(tahmin.get("uyari", ""))
 
             model_image = image_from_bytes(raw)
             # Sabit A ayarları: k=2, 180 açı, 4 px adım, merkez ayarı kapalı.

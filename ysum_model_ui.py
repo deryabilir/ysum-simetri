@@ -54,8 +54,3 @@ def model_tahmini_goster(raw, baslik):
     c1, c2 = st.columns(2)
     c1.metric("Nevüs (nv)", f"%{p_nv:.1f}")
     c2.metric("Melanom (mel)", f"%{p_mel:.1f}")
-    st.warning(
-        "Araştırma amaçlı, klinik değil. Bu yüzdeler yalnızca bu veri kümesinde "
-        "kalibre edilmiş model çıktılarıdır; tanı veya risk değildir. "
-        "Bağımsız test yapılmamıştır."
-    )
