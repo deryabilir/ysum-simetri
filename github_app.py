@@ -4639,8 +4639,7 @@ with tabs[7]:
     st.markdown(
         """
         <div class="section-card">
-        Araştırma amaçlıdır; klinik tanı veya kişisel risk bilgisi sunmaz.
-**Bağımsız test (Derm7pt):** 320 vaka, ROC-AUC 0,764; yüzdeler kesin olasılık değildir.
+        Araştırma amaçlıdır; klinik tanı veya kişisel risk bilgisi sunmaz.<br><b>Bağımsız test (Derm7pt):</b> 320 vaka, ROC-AUC 0,764; yüzdeler kesin olasılık değildir.
         </div>
         """,
         unsafe_allow_html=True,
